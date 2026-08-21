@@ -1,0 +1,1193 @@
+/* =========================================
+   CHAI HOUSE - PREMIUM TEA WEBSITE
+   Final CSS
+========================================= */
+
+
+/* =========================================
+   1. RESET & GLOBAL
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background: #17100c;
+    color: #f8eee5;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+section {
+    padding: 100px 8%;
+}
+
+h1,
+h2,
+h3 {
+    font-family: "DM Serif Display", serif;
+}
+
+h2 {
+    font-size: 48px;
+    line-height: 1.2;
+}
+
+h1 span,
+h2 span {
+    color: #d99a62;
+}
+
+.section-label {
+    color: #d99a62;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    margin-bottom: 15px;
+}
+
+
+/* =========================================
+   2. NAVBAR
+========================================= */
+
+.navbar {
+    width: 100%;
+    min-height: 80px;
+
+    padding: 0 8%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background: rgba(23, 16, 12, 0.92);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.logo {
+    font-family: "DM Serif Display", serif;
+    font-size: 28px;
+    color: #f5dfc8;
+}
+
+.logo span {
+    font-size: 24px;
+}
+
+.navbar nav {
+    display: flex;
+    gap: 32px;
+}
+
+.navbar nav a {
+    color: #cdb9a9;
+    font-size: 14px;
+    font-weight: 500;
+
+    position: relative;
+
+    transition: 0.3s;
+}
+
+.navbar nav a::after {
+    content: "";
+
+    position: absolute;
+    left: 0;
+    bottom: -7px;
+
+    width: 0;
+    height: 2px;
+
+    background: #d99a62;
+
+    transition: 0.3s;
+}
+
+.navbar nav a:hover {
+    color: #d99a62;
+}
+
+.navbar nav a:hover::after {
+    width: 100%;
+}
+
+.nav-btn {
+    background: #d99a62;
+    color: #21130c;
+
+    padding: 11px 23px;
+
+    border-radius: 30px;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    transition: 0.3s;
+}
+
+.nav-btn:hover {
+    background: #f0c294;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 30px rgba(217, 154, 98, 0.2);
+}
+
+
+/* =========================================
+   3. HERO SECTION
+========================================= */
+
+.hero {
+    min-height: calc(100vh - 80px);
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 70px;
+
+    position: relative;
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            circle at 80% 40%,
+            rgba(166, 95, 53, 0.25),
+            transparent 30%
+        ),
+        radial-gradient(
+            circle at 15% 80%,
+            rgba(217, 154, 98, 0.08),
+            transparent 35%
+        ),
+        #17100c;
+}
+
+.hero::before {
+    content: "";
+
+    position: absolute;
+
+    width: 500px;
+    height: 500px;
+
+    border-radius: 50%;
+
+    border: 1px solid rgba(217, 154, 98, 0.08);
+
+    top: -250px;
+    right: -200px;
+}
+
+.hero-content {
+    width: 52%;
+
+    position: relative;
+    z-index: 2;
+}
+
+.small-title {
+    color: #d99a62;
+
+    font-size: 12px;
+    font-weight: 700;
+
+    letter-spacing: 4px;
+
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(65px, 7vw, 105px);
+
+    line-height: 0.94;
+
+    color: #fff5eb;
+
+    letter-spacing: -2px;
+}
+
+.hero-text {
+    max-width: 530px;
+
+    color: #b9a295;
+
+    font-size: 15px;
+
+    margin: 30px 0;
+}
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.primary-btn {
+    display: inline-block;
+
+    background: #d99a62;
+    color: #21130c;
+
+    padding: 14px 28px;
+
+    border-radius: 30px;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    transition: 0.3s;
+}
+
+.primary-btn:hover {
+    background: #f0c294;
+
+    transform: translateY(-4px);
+
+    box-shadow:
+        0 15px 35px rgba(217, 154, 98, 0.2);
+}
+
+.secondary-btn {
+    color: #d8c4b5;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    transition: 0.3s;
+}
+
+.secondary-btn:hover {
+    color: #d99a62;
+}
+
+
+/* =========================================
+   4. HERO CUP
+========================================= */
+
+.hero-image {
+    width: 43%;
+    min-height: 520px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    position: relative;
+}
+
+.circle {
+    position: absolute;
+
+    width: 430px;
+    height: 430px;
+
+    border-radius: 50%;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(217, 154, 98, 0.35),
+            rgba(107, 63, 41, 0.14),
+            transparent 70%
+        );
+
+    box-shadow:
+        0 0 100px rgba(166, 95, 53, 0.12);
+}
+
+.tea-card {
+    width: 330px;
+    height: 400px;
+
+    position: relative;
+    z-index: 2;
+
+    border-radius: 180px 180px 30px 30px;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(255, 255, 255, 0.12),
+            rgba(255, 255, 255, 0.03)
+        );
+
+    border: 1px solid rgba(255, 255, 255, 0.1);
+
+    backdrop-filter: blur(10px);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    box-shadow:
+        0 30px 80px rgba(0, 0, 0, 0.35);
+}
+
+.cup {
+    width: 175px;
+    height: 175px;
+
+    border-radius: 50%;
+
+    background:
+        radial-gradient(
+            circle at 35% 30%,
+            #8c5738,
+            #4c2819 70%
+        );
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 75px;
+
+    box-shadow:
+        inset 0 -15px 25px rgba(0, 0, 0, 0.25),
+        0 25px 40px rgba(0, 0, 0, 0.35);
+}
+
+
+/* Steam */
+
+.steam {
+    position: absolute;
+
+    width: 10px;
+    height: 80px;
+
+    border-left: 3px solid rgba(240, 194, 148, 0.35);
+
+    border-radius: 50%;
+
+    top: 65px;
+
+    animation: steam 3s infinite ease-in-out;
+}
+
+.steam-one {
+    left: 135px;
+}
+
+.steam-two {
+    right: 135px;
+
+    animation-delay: 1.2s;
+}
+
+@keyframes steam {
+
+    0% {
+        transform: translateY(15px);
+        opacity: 0;
+    }
+
+    50% {
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(-25px);
+        opacity: 0;
+    }
+}
+
+
+/* Floating Card */
+
+.floating-card {
+    position: absolute;
+
+    right: 0;
+    bottom: 60px;
+
+    background: rgba(255, 255, 255, 0.08);
+
+    border: 1px solid rgba(255, 255, 255, 0.1);
+
+    backdrop-filter: blur(12px);
+
+    padding: 17px 22px;
+
+    border-radius: 15px;
+
+    display: flex;
+    flex-direction: column;
+
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+
+    z-index: 5;
+}
+
+.floating-card strong {
+    color: #e5aa76;
+
+    font-size: 23px;
+}
+
+.floating-card span {
+    color: #c4afa0;
+
+    font-size: 10px;
+}
+
+
+/* =========================================
+   5. ABOUT
+========================================= */
+
+.about {
+    background: #21150f;
+
+    display: flex;
+    align-items: center;
+
+    gap: 100px;
+}
+
+.about-image {
+    width: 48%;
+    height: 500px;
+
+    border-radius: 25px;
+
+    position: relative;
+
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            circle at center,
+            rgba(217, 154, 98, 0.3),
+            transparent 60%
+        ),
+        #352016;
+
+    border: 1px solid rgba(255, 255, 255, 0.07);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.about-image::before {
+    content: "";
+
+    position: absolute;
+
+    width: 350px;
+    height: 350px;
+
+    border-radius: 50%;
+
+    border: 1px solid rgba(217, 154, 98, 0.25);
+}
+
+.about-cup {
+    width: 210px;
+    height: 210px;
+
+    border-radius: 50%;
+
+    position: relative;
+    z-index: 2;
+
+    background:
+        radial-gradient(
+            circle at 35% 30%,
+            #8d5839,
+            #4b2719 70%
+        );
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 90px;
+
+    box-shadow:
+        0 30px 60px rgba(0, 0, 0, 0.4);
+}
+
+.about-content {
+    width: 52%;
+}
+
+.about-content h2 {
+    color: #fff4e9;
+
+    margin-bottom: 25px;
+}
+
+.about-content p {
+    color: #b8a398;
+
+    max-width: 570px;
+
+    margin-bottom: 18px;
+
+    font-size: 14px;
+}
+
+.about-content .primary-btn {
+    margin-top: 15px;
+}
+
+
+/* =========================================
+   6. MENU
+========================================= */
+
+.menu {
+    background: #f3e5d5;
+
+    color: #382218;
+}
+
+.section-heading {
+    text-align: center;
+
+    max-width: 700px;
+
+    margin: 0 auto 60px;
+}
+
+.section-heading h2 {
+    color: #382218;
+}
+
+.section-heading > p:last-child {
+    color: #806b5d;
+
+    margin-top: 15px;
+}
+
+.menu-container {
+    max-width: 1200px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 25px;
+}
+
+.menu-card {
+    background: #fffaf4;
+
+    padding: 35px 25px;
+
+    border-radius: 20px;
+
+    text-align: center;
+
+    position: relative;
+
+    border: 1px solid #dfc9b3;
+
+    transition: 0.35s;
+}
+
+.menu-card:hover {
+    transform: translateY(-10px);
+
+    box-shadow:
+        0 25px 50px rgba(67, 40, 24, 0.14);
+}
+
+.menu-card.featured {
+    border: 2px solid #c17b49;
+}
+
+.popular {
+    position: absolute;
+
+    top: -12px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    background: #a65f35;
+
+    color: white;
+
+    padding: 5px 15px;
+
+    border-radius: 20px;
+
+    font-size: 9px;
+    font-weight: 700;
+
+    letter-spacing: 1px;
+}
+
+.menu-icon {
+    width: 80px;
+    height: 80px;
+
+    margin: 10px auto 20px;
+
+    border-radius: 50%;
+
+    background: #ead2ba;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 35px;
+}
+
+.menu-card h3 {
+    font-size: 25px;
+
+    color: #3b2418;
+
+    margin-bottom: 12px;
+}
+
+.menu-card p {
+    color: #806b5d;
+
+    font-size: 13px;
+
+    min-height: 70px;
+}
+
+.price {
+    margin-top: 20px;
+
+    color: #a65f35;
+
+    font-size: 22px;
+
+    font-weight: 700;
+}
+
+
+/* =========================================
+   7. WHY US
+========================================= */
+
+.why-us {
+    background: #17100c;
+
+    color: #fff4e9;
+}
+
+.features {
+    max-width: 1100px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 35px;
+}
+
+.feature {
+    text-align: center;
+}
+
+.feature-icon {
+    width: 75px;
+    height: 75px;
+
+    margin: 0 auto 20px;
+
+    border-radius: 50%;
+
+    background: rgba(166, 95, 53, 0.16);
+
+    border: 1px solid rgba(217, 154, 98, 0.15);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 30px;
+}
+
+.feature h3 {
+    color: #f5dfc8;
+
+    font-size: 23px;
+
+    margin-bottom: 10px;
+}
+
+.feature p {
+    color: #a99587;
+
+    font-size: 13px;
+}
+
+
+/* =========================================
+   8. SPECIAL SECTION
+========================================= */
+
+.special {
+    min-height: 500px;
+
+    display: flex;
+    align-items: center;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(22, 12, 7, 0.97),
+            rgba(72, 39, 23, 0.78)
+        ),
+        #4b291c;
+
+    color: white;
+
+    position: relative;
+    overflow: hidden;
+}
+
+.special::after {
+    content: "☕";
+
+    position: absolute;
+
+    right: 8%;
+    bottom: -80px;
+
+    font-size: 350px;
+
+    opacity: 0.05;
+
+    transform: rotate(-15deg);
+}
+
+.special-content {
+    max-width: 700px;
+
+    position: relative;
+    z-index: 2;
+}
+
+.special .section-label {
+    color: #e2a36d;
+}
+
+.special h2 {
+    font-size: 58px;
+
+    color: #fff4e9;
+
+    margin-bottom: 25px;
+}
+
+.special h2 span {
+    color: #e2a36d;
+}
+
+.special p:not(.section-label) {
+    color: #d2bdae;
+
+    max-width: 600px;
+
+    margin-bottom: 30px;
+}
+
+.special .primary-btn {
+    background: #e2a36d;
+}
+
+.special .primary-btn:hover {
+    background: #f0c294;
+}
+
+
+/* =========================================
+   9. CONTACT
+========================================= */
+
+.contact {
+    background: #21150f;
+
+    color: #fff4e9;
+}
+
+.contact-container {
+    max-width: 1100px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 20px;
+}
+
+.contact-box {
+    background: #2a1b13;
+
+    text-align: center;
+
+    padding: 30px 20px;
+
+    border-radius: 18px;
+
+    border: 1px solid rgba(255, 255, 255, 0.07);
+
+    transition: 0.3s;
+}
+
+.contact-box:hover {
+    transform: translateY(-7px);
+
+    border-color: rgba(217, 154, 98, 0.3);
+
+    box-shadow:
+        0 20px 40px rgba(0, 0, 0, 0.2);
+}
+
+.contact-icon {
+    width: 60px;
+    height: 60px;
+
+    margin: 0 auto 15px;
+
+    border-radius: 50%;
+
+    background: rgba(166, 95, 53, 0.18);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 28px;
+}
+
+.contact-box h3 {
+    color: #f5dfc8;
+
+    font-size: 20px;
+
+    margin-bottom: 10px;
+}
+
+.contact-box p {
+    color: #a99587;
+
+    font-size: 13px;
+}
+
+
+/* =========================================
+   10. FOOTER
+========================================= */
+
+footer {
+    background: #0d0907;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 55px 8%;
+
+    border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.footer-logo {
+    font-family: "DM Serif Display", serif;
+
+    color: #f5dfc8;
+
+    font-size: 30px;
+
+    margin-bottom: 10px;
+}
+
+footer > p {
+    color: #9f8b7c;
+
+    font-size: 13px;
+}
+
+.social-links {
+    margin: 25px 0;
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 25px;
+}
+
+.social-links a {
+    color: #bda797;
+
+    font-size: 13px;
+
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    color: #d99a62;
+}
+
+.copyright {
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+
+    padding-top: 20px;
+
+    color: #78675d;
+
+    font-size: 11px;
+}
+
+
+/* =========================================
+   11. RESPONSIVE - TABLET
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .navbar {
+        padding: 0 5%;
+    }
+
+    .navbar nav {
+        gap: 18px;
+    }
+
+    section {
+        padding: 80px 6%;
+    }
+
+    .hero {
+        gap: 30px;
+    }
+
+    .hero h1 {
+        font-size: 70px;
+    }
+
+    .menu-container,
+    .features {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .contact-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about {
+        gap: 50px;
+    }
+}
+
+
+/* =========================================
+   12. RESPONSIVE - MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        height: auto;
+
+        padding: 18px 6%;
+
+        flex-wrap: wrap;
+
+        gap: 15px;
+    }
+
+    .navbar nav {
+        order: 3;
+
+        width: 100%;
+
+        justify-content: center;
+
+        gap: 18px;
+    }
+
+    .nav-btn {
+        display: none;
+    }
+
+
+    /* Hero */
+
+    .hero {
+        flex-direction: column;
+
+        text-align: center;
+
+        padding-top: 70px;
+        padding-bottom: 70px;
+    }
+
+    .hero-content {
+        width: 100%;
+    }
+
+    .hero h1 {
+        font-size: 65px;
+    }
+
+    .hero-text {
+        margin: 25px auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-image {
+        width: 100%;
+
+        min-height: 430px;
+    }
+
+
+    /* About */
+
+    .about {
+        flex-direction: column;
+    }
+
+    .about-image,
+    .about-content {
+        width: 100%;
+    }
+
+    .about-image {
+        height: 400px;
+    }
+
+
+    /* Special */
+
+    .special h2 {
+        font-size: 45px;
+    }
+}
+
+
+/* =========================================
+   13. RESPONSIVE - SMALL MOBILE
+========================================= */
+
+@media (max-width: 550px) {
+
+    section {
+        padding: 70px 5%;
+    }
+
+    h2 {
+        font-size: 38px;
+    }
+
+    .navbar nav {
+        gap: 12px;
+    }
+
+    .navbar nav a {
+        font-size: 11px;
+    }
+
+    .logo {
+        font-size: 23px;
+    }
+
+
+    /* Hero */
+
+    .hero h1 {
+        font-size: 52px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    .hero-image {
+        min-height: 360px;
+    }
+
+    .circle {
+        width: 290px;
+        height: 290px;
+    }
+
+    .tea-card {
+        width: 260px;
+        height: 320px;
+    }
+
+    .cup {
+        width: 135px;
+        height: 135px;
+
+        font-size: 60px;
+    }
+
+    .floating-card {
+        right: 0;
+        bottom: 30px;
+    }
+
+
+    /* About */
+
+    .about-image {
+        height: 330px;
+    }
+
+
+    /* Cards */
+
+    .menu-container,
+    .features,
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+
+
+    /* Special */
+
+    .special h2 {
+        font-size: 38px;
+    }
+
+    .special::after {
+        font-size: 220px;
+    }
+}
